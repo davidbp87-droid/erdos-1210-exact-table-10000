@@ -1,0 +1,8 @@
+rows OK: 9999
+D(n)<=1 for all 2<=n<=10000; equality exactly n=2,3,4,6
+max D for n>=16: n=204 D=0.969538935774
+max D for n>=1001: n=1044 D=0.937237636895
+negative control non-coprime: rejected
+negative control out of range: rejected
+negative control altered D: rejected
+ALL CHECKS PASS
