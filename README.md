@@ -1,5 +1,9 @@
 # Erdős #1210 — finite computational result
 
+## Correction / follow-up (2026-12-25)
+
+Correction / follow-up (2026-12-25, review): a submission of 24 December 2026 already certified D(n) <= 1 for n up to 100,000, so that range statement below (to n = 10,000) is already covered. The remaining contribution of this package is the table of optimal witnesses and exact defects D(n) for 2 <= n <= 10000 in results1210.jsonl.gz (optimality solver-trusted, as caveated below).
+
 Exact finite computation for Erdős problem #1210 (pairwise coprime
 A subset of [1,n), sum_{a in A} 1/(n-a) <= sum_{p<n} 1/p + O(1)?), which
 remains open. Extends the July 2026 exact computation (2<=n<=1000) to
